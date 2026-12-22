@@ -11,6 +11,8 @@
   <a href="https://github.com/parksh4622-cell/fridge-planner#readme"><img src="https://img.shields.io/badge/Portfolio-ONE--EAT-E94C3F?style=for-the-badge" alt="원잇 포트폴리오" /></a>
   <a href="https://github.com/parksh4622-cell/fridge-planner#engineering-highlights"><img src="https://img.shields.io/badge/Engineering-Highlights-2F6255?style=for-the-badge" alt="핵심 기술 기여" /></a>
   <a href="https://github.com/parksh4622-cell/fridge-planner/tree/main/docs/portfolio"><img src="https://img.shields.io/badge/GitHub-Contributions-24292F?style=for-the-badge&logo=github" alt="개발 기여 기록" /></a>
+
+  **[대표 코드 및 재현 가능한 테스트](https://github.com/parksh4622-cell/fridge-planner#quick-review)** · [설계 문서](https://github.com/parksh4622-cell/fridge-planner/blob/main/docs/deliverables/AI_Agent_%EC%84%A4%EA%B3%84%EC%84%9C.md)
 </div>
 
 ## Engineering at a glance
@@ -60,14 +62,9 @@
 
 냉장고 사진·영상 재고 인식, 급식·가족 조건 기반 맞춤 추천, 아이 몫 조리, 주간 식품군 균형 및 채소 한 입 도전을 하나의 서비스로 연결했습니다.
 
-| 담당한 기술 | 핵심 설계 |
-| --- | --- |
-| Agent flow | 저녁 계획 A · 식후 기록 B · 급식 등록 C · 월간 리포트 D |
-| Human-in-the-loop | 사용자 질문, 상태 저장, 부모 승인 후 재개, 응답 검증 |
-| Agent reliability | 재촬영 한도, 규칙 기반 대체 흐름, 안전한 Worker 복구 |
-| Integration & quality | AWS 격리 앱 통합 검증, 예외·회귀시험, 코드 리뷰 |
+**발표·시연 콘텐츠 제작** — 실제 앱 화면을 활용한 Remotion 기반 시연 영상의 스토리 구성, 모션그래픽과 편집에도 참여했습니다.
 
-[프로젝트 상세](https://github.com/parksh4622-cell/fridge-planner#readme) · [AI Agent 설계서](https://github.com/parksh4622-cell/fridge-planner/blob/main/docs/deliverables/AI_Agent_%EC%84%A4%EA%B3%84%EC%84%9C.md) · [구현 코드](https://github.com/parksh4622-cell/fridge-planner/tree/main/backend/app/graphs) · [테스트 코드](https://github.com/parksh4622-cell/fridge-planner/tree/main/backend/tests/graphs)
+[프로젝트 상세](https://github.com/parksh4622-cell/fridge-planner#readme) · [시스템 아키텍처](https://github.com/parksh4622-cell/fridge-planner#02-system-architecture) · [구현 및 테스트](https://github.com/parksh4622-cell/fridge-planner#quick-review)
 
 ## Tech stack
 
@@ -93,7 +90,7 @@
 
 ### [React & Vite Study](https://github.com/parksh4622-cell/GitTestCloudReact)
 
-React 19와 Vite 환경에서 컴포넌트 구성 및 `useState`를 실습한 프런트엔드 학습 프로젝트입니다.
+React 19와 Vite 환경에서 컴포넌트 구성 및 `useState`를 실습한 프런트엔드 학습 프로젝트입니다. [실행 방법 및 코드](https://github.com/parksh4622-cell/GitTestCloudReact#readme)
 
 ## How I work
 
